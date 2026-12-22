@@ -1,0 +1,6 @@
+*.log
+*.tmp
+*.obj
+*.o
+*.pdb
+.vs/
